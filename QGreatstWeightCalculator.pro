@@ -1,6 +1,6 @@
 #  Project file for QGreatstWeightCalculator.
 #
-#  Copyright (C) 2011-2024 Stavros Filippidis
+#  Copyright (C) 2011-2025 Stavros Filippidis
 #  Contact: stavros@filippidis.name
 #
 #  This file is part of QGreatstWeightCalculator.
@@ -18,19 +18,25 @@
 #  You should have received a copy of the GNU General Public License
 #  along with QGreatstWeightCalculator.  If not, see <http://www.gnu.org/licenses/>.
 
-QT       += core gui
-greaterThan(QT_MAJOR_VERSION, 4): QT += widgets
+QT       += core gui widgets
+CONFIG   += c++17
+
 TARGET = QGreatstWeightCalculator
 TEMPLATE = app
+
 SOURCES += main.cpp \
     mainwindow.cpp
+
 HEADERS  += \
     mainwindow.h
+
 FORMS    += \
     mainwindow.ui
+
 mac {
     ICON = QGreatstWeightCalculator.icns
 }
-win32-g++ {
+
+win32 {
     RC_FILE = QGreatstWeightCalculator.rc
 }

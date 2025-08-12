@@ -1,6 +1,6 @@
 // The main function of the application.
 
-// Copyright (C) 2011-2024 Stavros Filippidis
+// Copyright (C) 2011-2025 Stavros Filippidis
 // Contact: stavros@filippidis.name
 
 // This file is part of QGreatstWeightCalculator.
@@ -24,7 +24,7 @@
 int main(int argc, char *argv[])
 {    
     QApplication application(argc, argv);
-    application.setApplicationName(QString::fromWCharArray(L"QGreatstWeightCalculator"));
+    application.setApplicationName("QGreatstWeightCalculator");
     application.setQuitOnLastWindowClosed(true);
     MainWindow window;
     window.show();

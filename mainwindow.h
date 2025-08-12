@@ -1,6 +1,6 @@
 // Header file for the main window.
 
-// Copyright (C) 2011-2024 Stavros Filippidis
+// Copyright (C) 2011-2025 Stavros Filippidis
 // Contact: stavros@filippidis.name
 
 // This file is part of QGreatstWeightCalculator.
@@ -27,8 +27,11 @@
 #include <QDateTime>
 #include <QTextStream>
 #include <QDir>
+#include <QJsonDocument>
+#include <QJsonObject>
+#include <QJsonArray>
 
-void displayInformationMessage(QString infoText, QString title);
+void displayInformationMessage(QString infoText, QString title, QMessageBox::Icon icon);
 
 namespace Ui
 {
@@ -46,17 +49,18 @@ private:
     double m_height = 180.0;
     double m_age = 40.0;
     int m_gender_index = 0;
-    int m_actividy_index = 0;
+    int m_activity_index = 0;
     Ui::MainWindow *m_ui;
     bool m_doesDataFileExist;
     void populate_history();
     void create_history();
+    void updateUiFields();
 private slots:
-    void on_pushButtonExit_clicked();
     void about();
-    void on_pushButtonSave_clicked();
-    void on_pushButtonCalculate_clicked();
-    void on_pushButtonResetData_clicked();
+    void exitApplication();
+    void saveData();
+    void calculate();
+    void resetData();
 }; // class MainWindow
 
 #endif
