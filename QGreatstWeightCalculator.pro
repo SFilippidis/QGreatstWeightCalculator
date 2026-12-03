@@ -1,6 +1,6 @@
 #  Project file for QGreatstWeightCalculator.
 #
-#  Copyright (C) 2011-2025 Stavros Filippidis
+#  Copyright (C) 2011-2026 Stavros Filippidis
 #  Contact: sfilippidis@gmail.com
 #
 #  This file is part of QGreatstWeightCalculator.
