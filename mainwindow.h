@@ -1,7 +1,7 @@
 // Header file for the main window.
 
 // Copyright (C) 2011-2025 Stavros Filippidis
-// Contact: stavros@filippidis.name
+// Contact: sfilippidis@gmail.com
 
 // This file is part of QGreatstWeightCalculator.
 
